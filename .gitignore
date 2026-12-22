@@ -1,0 +1,13 @@
+# Secrets and Hermes runtime state must never be committed
+.env
+*.env
+auth.json
+credentials.json
+*.session
+*.db
+*.db-*
+sessions/
+logs/
+memories/
+certs/
+node_modules/
